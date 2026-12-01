@@ -4,14 +4,14 @@
 
 ## 📈 Overall Metrics
 
-- **Total Tasks**: `7`
-- **Completed**: `7` (✅)
+- **Total Tasks**: `8`
+- **Completed**: `8` (✅)
 - **Pending**: `0` (⏳)
 - **Resolution Rate**: `100.0%`
 
 ```mermaid
 pie title Task Status Breakdown
-    "Completed" : 7
+    "Completed" : 8
     "Pending" : 0.001
 ```
 
@@ -19,6 +19,7 @@ pie title Task Status Breakdown
 
 | Date | Completed | Pending | Total | Status |
 | :---: | :---: | :---: | :---: | :---: |
+| 01-12-2026 | 1 | 0 | 1 | ✅ All Done |
 | 25-11-2026 | 1 | 0 | 1 | ✅ All Done |
 | 13-11-2026 | 2 | 0 | 2 | ✅ All Done |
 | 12-11-2026 | 2 | 0 | 2 | ✅ All Done |
@@ -28,10 +29,10 @@ pie title Task Status Breakdown
 ```mermaid
 xychart-beta
     title "Tasks Created vs Resolved by Date"
-    x-axis ["03-11-2026", "11-11-2026", "12-11-2026", "13-11-2026", "25-11-2026"]
+    x-axis ["03-11-2026", "11-11-2026", "12-11-2026", "13-11-2026", "25-11-2026", "01-12-2026"]
     y-axis "Number of Tasks" 0 --> 10
-    bar [1, 1, 2, 2, 1]
-    line [1, 1, 2, 2, 1]
+    bar [1, 1, 2, 2, 1, 1]
+    line [1, 1, 2, 2, 1, 1]
 ```
 
 *Bar: Total Created | Line: Resolved*

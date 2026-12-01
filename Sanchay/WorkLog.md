@@ -2,6 +2,34 @@
 
 ---
 
+## 📅 30-11-2026
+
+### 🔹 Task 1: Prevent Duplicate PO Entries During PO Review
+- **Page / Module**: Purchase Order (PO) Review
+- **Issue**: Duplicate PO entries could be created during the review process.
+- **Solution / Resolution**: Added client-side validation to check the PO number and prevent duplication before submission.
+- **Status**: ![](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square)
+
+---
+
+### 🔹 Task 2: Transfer Indents from PO_Indent to PO_Emergency for Store Section
+- **Page / Module**: Indent Workflow / Store Section
+- **Issue / Requirement**: Transfer target indents from `PO_Indent` to `PO_Emergency` so they route to the Store section.
+- **Solution / Resolution**: Updated the target indent records to set `currentstatus = 'S-7'` for Store section routing.
+- **Status**: ![](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square)
+
+---
+
+### 🔹 Task 3: Exclude Non-Applicable Vendors from Floating Window
+- **Page / Module**: Floating Window / Vendor Selection
+- **Issue**: Vendors without item-providing authorization (not applicable for floating) were still appearing in the floating window list.
+- **Solution / Resolution**: Added validation to filter out vendors that do not have floating applicability/authorization.
+- **Status**: ![](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square)
+
+---
+
+<br/>
+
 ## 📅 26-11-2026
 
 ### 🔹 Task 1: Transfer Indents from RFQ to Emergency Indents for Direct Store Routing

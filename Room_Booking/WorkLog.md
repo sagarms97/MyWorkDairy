@@ -2,6 +2,18 @@
 
 ---
 
+## 📅 30-11-2026
+
+### 🔹 Task 1: Fix Big Rooms (Hall) Rent Amount Entry
+- **Page / Module**: Room Booking / Hall Tariff
+- **Issue**: Rent calculation/entry issue for Big Rooms (Hall) bookings.
+- **Solution / Resolution**: Provided an input provision allowing users to enter the custom rent amount directly for Big Rooms (Hall).
+- **Status**: ![](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square)
+
+---
+
+<br/>
+
 ## 📅 25-11-2026
 
 ### 🔹 Task 1: Resolve Amount Discrepancy in Reconciliation Report

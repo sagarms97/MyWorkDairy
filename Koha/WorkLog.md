@@ -2,6 +2,22 @@
 
 ---
 
+## 📅 01-12-2026
+
+### 🔹 Task 1: Fix Error 403 (Forbidden) on Koha OPAC Search Pagination
+- **Institute**: Dharwad
+- **Page / Config**: Koha OPAC Search Results (`/etc/koha/apache-shared-opac-plack.conf`)
+- **Issue**: Clicking on Page 2, Page 3, or Next in Koha OPAC search results displayed an Error 403 (Forbidden) message.
+- **Solution / Resolution**: Identified that an Apache rewrite/security rule matching `offset=` was blocking legitimate pagination requests. Removed the `offset=` match from `/etc/koha/apache-shared-opac-plack.conf`:
+  ```bash
+  sudo sed -i 's/|count=50|offset=//g; s/|offset=//g' /etc/koha/apache-shared-opac-plack.conf
+  ```
+- **Status**: ![](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square)
+
+---
+
+<br/>
+
 ## 📅 25-11-2026
 
 ### 🔹 Task 1: Audit Server Health and Process Load Metrics
