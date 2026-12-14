@@ -2,6 +2,295 @@
 
 ---
 
+## 📅 14-12-2026
+
+### 🔹 Task 1: Display Indent Submitted Date in Indent Review (Store Section)
+- **Page / Module**: Indent Review / Store Section
+- **Priority**: Critical
+- **Issue / Requirement**: Store section users needed the Indent Submitted date displayed during Indent Review.
+- **Solution / Resolution**: Implementing the Indent Submitted Date column/field in the Store Section Indent Review view.
+- **Status**: ![](https://img.shields.io/badge/Status-Pending-yellow?style=flat-square) *(Under Progress)*
+
+---
+
+### 🔹 Task 2: Fix Preview Mismatch Between Indent PO Preview and Awarded PO Preview (`15179`)
+- **Page / Module**: PO Preview (`BLDEA English Medium Pre Primary & Primary School, Savalagi - 15179`)
+- **Priority**: Critical
+- **Issue**: Discrepancy observed between the Indent PO Preview and the Awarded PO Preview.
+- **Solution / Resolution**: Investigating and aligning the data queries/templates between Indent PO Preview and Awarded PO Preview.
+- **Status**: ![](https://img.shields.io/badge/Status-Pending-yellow?style=flat-square) *(Under Progress)*
+
+---
+
+<br/>
+
+## 📅 11-12-2026
+
+### 🔹 Task 1: Add Discount Rate & Amount in Indent Modify
+- **Page / Module**: Indent Modification
+- **Priority**: Critical
+- **Issue / Requirement**: Support editing and calculation of Discount Rate and Discount Amount during Indent Modify.
+- **Solution / Resolution**: Adding Discount Rate and Amount fields and calculation logic to the Indent Modify screen.
+- **Status**: ![](https://img.shields.io/badge/Status-Pending-yellow?style=flat-square) *(Under Progress)*
+
+---
+
+### 🔹 Task 2: Add GST Rate & Amount (SGST, CGST & IGST) Support
+- **Page / Module**: Indent / PO Tax Calculation
+- **Priority**: Critical
+- **Issue / Requirement**: Support GST Rate and Amount breakdown (SGST, CGST, and IGST).
+- **Solution / Resolution**: Implementing SGST, CGST, and IGST rate and amount calculation fields.
+- **Status**: ![](https://img.shields.io/badge/Status-Pending-yellow?style=flat-square) *(Under Progress)*
+
+---
+
+<br/>
+
+## 📅 09-12-2026
+
+### 🔹 Task 1: Revert Approved Indent `IN/EMPHPSS/26-27/4979` to Store Section
+- **Page / Module**: Indent Workflow / Store Section
+- **Priority**: Critical
+- **Issue / Requirement**: Revert approved indent `IN/EMPHPSS/26-27/4979` back to the Store Section for indent modification.
+- **Solution / Resolution**: Reverted indent `IN/EMPHPSS/26-27/4979` to the Store Section for modification.
+- **Status**: ![](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square)
+
+---
+
+### 🔹 Task 2: Remove Specification Length Limit in Indent Item Editing
+- **Page / Module**: Indent Creation / Edit Items
+- **Priority**: Critical
+- **Issue / Requirement**: Users needed to enter longer item specifications in indents without truncation/length restrictions.
+- **Solution / Resolution**: Removed the character length restriction on the item specifications field in Indent.
+- **Status**: ![](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square)
+
+---
+
+### 🔹 Task 3: Remove Item No. 15 from `PO/SSMCOP/13/26-27`
+- **Page / Module**: Purchase Order (`PO/SSMCOP/13/26-27`)
+- **Priority**: Critical
+- **Issue / Requirement**: Remove Item No. 15 (*Orbital Shaking Incubator Bench Top Microprocessor Controlled with LCD, Part No: CIS-18-Plus, Brand: REMI*) from `PO/SSMCOP/13/26-27`.
+- **Solution / Resolution**: Removed Item No. 15 from `PO/SSMCOP/13/26-27` as requested.
+- **Status**: ![](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square)
+
+---
+
+<br/>
+
+## 📅 08-12-2026
+
+### 🔹 Task 1: Display Purchase Committee Members Names on Comparative Statement Print
+- **Page / Module**: Comparative Statement Print
+- **Priority**: Critical
+- **Issue / Requirement**: Include the names of Purchase Committee members at the bottom of the printed Comparative Statement.
+- **Solution / Resolution**: Updated the Comparative Statement print template to display Purchase Committee members' names at the bottom.
+- **Status**: ![](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square)
+
+---
+
+### 🔹 Task 2: Institute-Wise Item & Amount Breakup in Comparative Statement
+- **Page / Module**: Comparative Statement
+- **Priority**: Critical
+- **Issue / Requirement**: Provide a breakup of institute-wise items and amounts in the Comparative Statement.
+- **Solution / Resolution**: Pending implementation of institute-wise item and amount breakdown in the Comparative Statement.
+- **Status**: ![](https://img.shields.io/badge/Status-Pending-yellow?style=flat-square)
+
+---
+
+### 🔹 Task 3: Provide L1 Quotation Download / Print in Purchase Entry Level
+- **Page / Module**: Purchase Entry Level
+- **Priority**: Critical
+- **Issue / Requirement**: Allow users to download or print the L-1 Quotation directly from the Purchase Entry level.
+- **Solution / Resolution**: Pending addition of L1 Quotation download/print option in Purchase Entry.
+- **Status**: ![](https://img.shields.io/badge/Status-Pending-yellow?style=flat-square)
+
+---
+
+### 🔹 Task 4: Match Main Category with Sub Category During Item Edit
+- **Page / Module**: Item Master / Item Edit
+- **Priority**: Moderate
+- **Issue / Requirement**: Ensure Main Category properly filters and matches Sub Category when editing item masters.
+- **Solution / Resolution**: Pending update to cascade/match Main Category and Sub Category on Item Edit.
+- **Status**: ![](https://img.shields.io/badge/Status-Pending-yellow?style=flat-square)
+
+---
+
+### 🔹 Task 5: Provide Inactive Option for Main Category & Sub Category
+- **Page / Module**: Category Master
+- **Priority**: Moderate
+- **Issue / Requirement**: Allow marking Main Category and Sub Category records as inactive.
+- **Solution / Resolution**: Pending addition of inactive status toggle for Main Category and Sub Category masters.
+- **Status**: ![](https://img.shields.io/badge/Status-Pending-yellow?style=flat-square)
+
+---
+
+### 🔹 Task 6: Display Advance Against Purchase Order Records for Indenters
+- **Page / Module**: Indenter Login / Advance Against PO
+- **Priority**: Moderate
+- **Issue / Requirement**: Display records of advance payments made against Purchase Orders for Indenters.
+- **Solution / Resolution**: Enabled display of advance payment records against Purchase Orders in the Indenter view.
+- **Status**: ![](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square)
+
+---
+
+<br/>
+
+## 📅 07-12-2026
+
+### 🔹 Task 1: Add Total Row for Quantities and Approximate Total Amount
+- **Page / Module**: Indent / PO Summary Table
+- **Priority**: Critical
+- **Issue / Requirement**: Add a summary total row displaying total Quantities and Approximate Total amount.
+- **Solution / Resolution**: Added a footer total row summing Quantities and Approximate Total amount.
+- **Status**: ![](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square)
+
+---
+
+### 🔹 Task 2: Revert Approved Indent `14634` (Engineering Campus - Old Boys Hostel, Vijayapur) to Store
+- **Page / Module**: Indent Workflow / Store Section
+- **Priority**: Critical
+- **Issue / Requirement**: Revert approved indent code `14634` for Engineering Campus - Old Boys Hostel, Vijayapur to Store Section for modification.
+- **Solution / Resolution**: Reverted indent `14634` back to Store Section for modification.
+- **Status**: ![](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square)
+
+---
+
+<br/>
+
+## 📅 04-12-2026
+
+### 🔹 Task 1: Display Reason for Reverted GRN in Store for Indenter
+- **Page / Module**: GRN / Store & Indenter View
+- **Priority**: Critical
+- **Issue / Requirement**: Provide a column showing the reason for reverted GRNs in Store for the Indenter.
+- **Solution / Resolution**: Added the "Reason for Reverted GRN" column in the Store/Indenter view.
+- **Status**: ![](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square)
+
+---
+
+### 🔹 Task 2: Add Home Page Pop-up Notifications for Reverted GRN & Indents PO
+- **Page / Module**: Home Page / Notifications
+- **Priority**: Critical
+- **Issue / Requirement**: Show pop-up notifications on the Home Page for reverted GRNs and Indents PO.
+- **Solution / Resolution**: Implemented Home Page pop-up notifications alerting users about reverted GRNs and Indents PO.
+- **Status**: ![](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square)
+
+---
+
+### 🔹 Task 3: Add Cancelled Indents Tile in Indent Tracker
+- **Page / Module**: Indent Tracker
+- **Priority**: Critical
+- **Issue / Requirement**: Provide a separate tile for Cancelled Indents in the Indent Tracker.
+- **Solution / Resolution**: Pending addition of Cancelled Indents tile in Indent Tracker.
+- **Status**: ![](https://img.shields.io/badge/Status-Pending-yellow?style=flat-square)
+
+---
+
+### 🔹 Task 4: Save as Draft for PO Entry in Store
+- **Page / Module**: Store / PO Entry
+- **Priority**: Critical
+- **Issue / Requirement**: Allow Store users to save PO entries as a draft before final submission.
+- **Solution / Resolution**: Implemented "Save as Draft" functionality for PO Entry in Store.
+- **Status**: ![](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square)
+
+---
+
+### 🔹 Task 5: Auto Save for GRN in Indenter Login
+- **Page / Module**: Indenter Login / GRN
+- **Priority**: Critical
+- **Issue / Requirement**: Provide Auto Save functionality for GRN in Indenter Login.
+- **Solution / Resolution**: Pending implementation of GRN Auto Save in Indenter Login.
+- **Status**: ![](https://img.shields.io/badge/Status-Pending-yellow?style=flat-square)
+
+---
+
+### 🔹 Task 6: Fix Multi-Tab Session Auto Logout for Different User Logins
+- **Page / Module**: Authentication / Session Management
+- **Priority**: Moderate
+- **Issue**: Logging in with different user accounts in multiple tabs of the same browser causes auto-logout / session conflicts.
+- **Solution / Resolution**: Pending session isolation fix to support simultaneous logins across browser tabs.
+- **Status**: ![](https://img.shields.io/badge/Status-Pending-yellow?style=flat-square)
+
+---
+
+### 🔹 Task 7: Add Search Button for Switching Institutes (As in ERP)
+- **Page / Module**: Navigation / Institute Switcher
+- **Priority**: Moderate
+- **Issue / Requirement**: Provide a search button for switching between institutes, matching the ERP interface.
+- **Solution / Resolution**: Added an institute search button for quick switching between institutes.
+- **Status**: ![](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square)
+
+---
+
+### 🔹 Task 8: Item Master Import in Excel (Store Login)
+- **Page / Module**: Store Login / Item Master
+- **Priority**: Critical
+- **Issue / Requirement**: Provide Excel import functionality for creating Item Master records in Store Login.
+- **Solution / Resolution**: Pending Excel import feature for Item Master creation.
+- **Status**: ![](https://img.shields.io/badge/Status-Pending-yellow?style=flat-square)
+
+---
+
+### 🔹 Task 9: Vendor & Item Master Creation for Indenters with Approval Process
+- **Page / Module**: Indenter Login / Master Creation Workflow
+- **Priority**: Critical
+- **Issue / Requirement**: Provide an option for Indenters to request creation of Vendor Master and Item Master records with an approval flow.
+- **Solution / Resolution**: Pending implementation of Indenter-initiated Vendor/Item Master creation with approval workflow.
+- **Status**: ![](https://img.shields.io/badge/Status-Pending-yellow?style=flat-square)
+
+---
+
+### 🔹 Task 10: Support Multiple Bank Accounts & Addresses for Vendors
+- **Page / Module**: Vendor Master
+- **Priority**: Critical
+- **Issue / Requirement**: Support vendors having multiple bank accounts and addresses (e.g., Novateur Electrical & Digital Systems Pvt. Ltd., AarGees Business Solutions, Dell International Services India Pvt. Ltd., Energy Needs, Nagaraj Agency).
+- **Solution / Resolution**: Pending schema and UI updates to support multiple bank accounts and addresses per vendor.
+- **Status**: ![](https://img.shields.io/badge/Status-Pending-yellow?style=flat-square)
+
+---
+
+### 🔹 Task 11: Fix Duplicate GRN Transaction (`IN/INDPUJKD/26-27/3354`)
+- **Page / Module**: Indenter Login / GRN
+- **Priority**: Moderate
+- **Issue**: Duplicate GRN transaction showing two GRNs in Indenter Login for `IN/INDPUJKD/26-27/3354`.
+- **Solution / Resolution**: Resolved the duplicate GRN transaction for `IN/INDPUJKD/26-27/3354`.
+- **Status**: ![](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square)
+
+---
+
+### 🔹 Task 12: Show Current GRN Request in First View on Payment Approval Screen
+- **Page / Module**: GRN Payment Approval Screen
+- **Priority**: Critical
+- **Issue / Requirement**: Display the current GRN request in the first view on the GRN Payment Approval screen.
+- **Solution / Resolution**: Updated the GRN Payment Approval screen ordering/view so the current GRN request appears first.
+- **Status**: ![](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square)
+
+---
+
+<br/>
+
+## 📅 03-12-2026
+
+### 🔹 Task 1: Update Vendor on `PO/WO/HO/39/26-27` to Shringar Tailors
+- **Page / Module**: Purchase Order (`WO/HO/39/26-27`)
+- **Priority**: Critical
+- **Issue / Requirement**: Change the vendor from `SHRINGAR TEXTILES` to `Shringar Tailors` on PO Ref No `WO/HO/39/26-27`.
+- **Solution / Resolution**: Updated the vendor mapping on `WO/HO/39/26-27` to `Shringar Tailors`.
+- **Status**: ![](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square)
+
+---
+
+### 🔹 Task 2: User ID & Password Reset (Mobile OTP) and User Manual for Existing Vendors
+- **Page / Module**: Vendor Portal / Authentication & Documentation
+- **Priority**: Critical
+- **Issue / Requirement**: Provide User ID & Password Reset via mobile OTP and prepare a User Manual for the existing Vendor Master.
+- **Solution / Resolution**: Pending implementation of mobile OTP password reset and vendor user manual distribution.
+- **Status**: ![](https://img.shields.io/badge/Status-Pending-yellow?style=flat-square)
+
+---
+
+<br/>
+
 ## 📅 02-12-2026
 
 ### 🔹 Task 1: Add Comparative Statement PDF in PO Entry Level
@@ -30,9 +319,10 @@
 
 ### 🔹 Task 4: Support Decimal Quantities in PO Entry
 - **Page / Module**: Purchase Order (PO) Entry
-- **Issue**: Some items require decimal quantities during PO entry, but the input field currently rejects decimal values.
-- **Solution / Resolution**: Update the quantity textbox validation and numeric handling to accept decimal quantities.
-- **Status**: ![](https://img.shields.io/badge/Status-Pending-yellow?style=flat-square)
+- **Priority**: Critical
+- **Issue**: Some items require decimal quantities during PO entry, but the input field rejected decimal values.
+- **Solution / Resolution**: Updated the quantity textbox validation and numeric handling to accept decimal quantities in PO Entry.
+- **Status**: ![](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square)
 
 ---
 
@@ -40,6 +330,15 @@
 - **Page / Module**: Due Reminders / WhatsApp Notifications
 - **Issue / Requirement**: Vendors needed a direct website URL included in due reminder notifications.
 - **Solution / Resolution**: Created a new WhatsApp message template containing the website URL and linked it to the reminder button so vendors receive notifications with the URL.
+- **Status**: ![](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square)
+
+---
+
+### 🔹 Task 6: Provide Extend Bid Close Date Option for Closed Bids
+- **Page / Module**: RFQ / Bid Management
+- **Priority**: Critical
+- **Issue / Requirement**: Allow extending the bid close date for closed bids, visible only when no vendors have submitted a bid.
+- **Solution / Resolution**: Added an "Extend Bid Close Date" option on closed bids conditioned to appear only if zero vendors have submitted bids.
 - **Status**: ![](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square)
 
 ---
@@ -72,6 +371,51 @@
 
 ---
 
+### 🔹 Task 4: Emergency Indent RFQ Created — `IN/SBMPCBSE/26-27/4145`
+- **Page / Module**: Indent RFQ / Emergency Indent
+- **Priority**: Critical
+- **Issue / Requirement**: Vidyelekha - School Bus GPS Integration (`IN/SBMPCBSE/26-27/4145`).
+- **Solution / Resolution**: Processed and created Emergency Indent RFQ for `IN/SBMPCBSE/26-27/4145`.
+- **Status**: ![](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square)
+
+---
+
+### 🔹 Task 5: Emergency Indent RFQ Created — `IN/BLDGLH1/26-27/4789`
+- **Page / Module**: Indent RFQ / Emergency Indent
+- **Priority**: Critical
+- **Issue / Requirement**: Renovation work at Nursing Hostel (`IN/BLDGLH1/26-27/4789`).
+- **Solution / Resolution**: Processed and created Emergency Indent RFQ for `IN/BLDGLH1/26-27/4789`.
+- **Status**: ![](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square)
+
+---
+
+### 🔹 Task 6: Emergency Indent RFQ Created — `IN/CBSEJKD/26-27/4810`
+- **Page / Module**: Indent RFQ / Emergency Indent
+- **Priority**: Critical
+- **Issue / Requirement**: Approval for annual day medal and mementos for sports meet (`IN/CBSEJKD/26-27/4810`).
+- **Solution / Resolution**: Processed and created Emergency Indent RFQ for `IN/CBSEJKD/26-27/4810`.
+- **Status**: ![](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square)
+
+---
+
+### 🔹 Task 7: Emergency Indent RFQ Created — `IN/BLDEACET/26-27/4828`
+- **Page / Module**: Indent RFQ / Emergency Indent
+- **Priority**: Critical
+- **Issue / Requirement**: Requirement for Water Storage Tank (Syntax) 5000 Liter for Fire Safety System (`IN/BLDEACET/26-27/4828`).
+- **Solution / Resolution**: Processed and created Emergency Indent RFQ for `IN/BLDEACET/26-27/4828`.
+- **Status**: ![](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square)
+
+---
+
+### 🔹 Task 8: Delete Duplicate Purchase Order (`PO/SBMPCBSE/15/26-27`)
+- **Page / Module**: Purchase Orders (`PO/SBMPCBSE/14/26-27` & `PO/SBMPCBSE/15/26-27`)
+- **Priority**: Critical
+- **Issue**: Duplicate Purchase Order generated (`PO/SBMPCBSE/14/26-27` & `PO/SBMPCBSE/15/26-27`).
+- **Solution / Resolution**: Deleted duplicate Purchase Order `PO/SBMPCBSE/15/26-27`.
+- **Status**: ![](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square)
+
+---
+
 <br/>
 
 ## 📅 26-11-2026
@@ -81,6 +425,42 @@
 - **Issue / Requirement**: Two pending indents required immediate transfer to the Store section.
 - **Solution / Resolution**: Converted/transferred the two target indents from standard RFQ Indents to Emergency Indents (`PO_EMG`), allowing them to bypass intermediate RFQ processing and route directly into the Store section.
 - **Status**: ![](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square)
+
+---
+
+### 🔹 Task 2: Add Institute Text Search Filter in Indent Tracking
+- **Page / Module**: Indent Tracking
+- **Priority**: Moderate
+- **Issue / Requirement**: Users had to scroll down a long dropdown to select an Institute in Indent Tracking.
+- **Solution / Resolution**: Replaced/enhanced institute selection with a searchable textbox filter in Indent Tracking.
+- **Status**: ![](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square)
+
+---
+
+### 🔹 Task 3: Emergency Indent RFQ Created — `IN/HO/26-27/4310`
+- **Page / Module**: Indent RFQ / Emergency Indent
+- **Priority**: Critical
+- **Issue / Requirement**: Recruitment Ad. Edition: All Karnataka, Date: 30-10-2026 (`IN/HO/26-27/4310`).
+- **Solution / Resolution**: Processed and created Emergency Indent RFQ for `IN/HO/26-27/4310`.
+- **Status**: ![](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square)
+
+---
+
+### 🔹 Task 4: Construction Indent Category — Excel Import & End-to-End Workflow
+- **Page / Module**: Construction Indent Category
+- **Priority**: Critical
+- **Issue / Requirement**: Provide Excel import with specification, UoM, Qty & Rate, plus full workflow from Indent to Payment for Construction category.
+- **Solution / Resolution**: Pending implementation of Construction indent Excel import and workflow.
+- **Status**: ![](https://img.shields.io/badge/Status-Pending-yellow?style=flat-square)
+
+---
+
+### 🔹 Task 5: Remove Budget Validation in General Expenditure Indent
+- **Page / Module**: General Expenditure Indent
+- **Priority**: Critical
+- **Issue / Requirement**: Remove budget validation check for General Expenditure Indents.
+- **Solution / Resolution**: Pending removal of budget validation in General Expenditure Indent.
+- **Status**: ![](https://img.shields.io/badge/Status-Pending-yellow?style=flat-square)
 
 ---
 
@@ -98,9 +478,19 @@
 
 ### 🔹 Task 2: Fix Workflow Routing for Indents Reverted by Purchase Section
 - **Page / Module**: Indent Workflow / Section Routing
+- **Priority**: Critical
 - **Issue**: When an indent was reverted by the Purchase section, it was appearing in both Unit and Store sections rather than solely routing back to the Store section.
-- **Solution / Resolution**: Investigating and modifying section workflow filters to ensure reverted indents route exclusively to the Store section.
-- **Status**: ![](https://img.shields.io/badge/Status-Pending-yellow?style=flat-square)
+- **Solution / Resolution**: Updated section workflow filters so indents reverted by the Purchase section route exclusively to the Store section.
+- **Status**: ![](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square)
+
+---
+
+### 🔹 Task 3: Emergency Indent RFQ Created — `IN/HO/26-27/4455`
+- **Page / Module**: Indent RFQ / Emergency Indent
+- **Priority**: Critical
+- **Issue / Requirement**: AMC for 750 KW Tmeic Inverter - Solar (`IN/HO/26-27/4455`).
+- **Solution / Resolution**: Processed and created Emergency Indent RFQ for `IN/HO/26-27/4455`.
+- **Status**: ![](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square)
 
 ---
 
@@ -136,6 +526,46 @@
 - **Page**: Goods Receipt Note (GRN) Print / Report View
 - **Issue**: Reviewer/Store remarks were missing from the physical and PDF GRN printouts.
 - **Solution / Resolution**: Added a dedicated "Remarks" row in the GRN print report template dynamically populated from the database upon clicking Print.
+- **Status**: ![](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square)
+
+---
+
+### 🔹 Task 5: Finetuning of Purchase Section Menu
+- **Page / Module**: Purchase Section Menu
+- **Priority**: Critical
+- **Issue**: Purchase Executive faced confusion tracking the status across Indents, RFQ, PO, GRN, and Payments.
+- **Solution / Resolution**: Restructuring and finetuning Purchase Section menu navigation and status visibility.
+- **Status**: ![](https://img.shields.io/badge/Status-Pending-yellow?style=flat-square) *(Under Progress)*
+
+---
+
+<br/>
+
+## 📅 23-11-2026
+
+### 🔹 Task 1: Add Adjustment / Other Charges / Round Off Column in Purchase Orders Menu
+- **Page / Module**: Purchase Orders Menu
+- **Priority**: Moderate
+- **Issue / Requirement**: Provide columns for Adjustment, Other Charges, and Round Off in the Purchase Orders Menu.
+- **Solution / Resolution**: Added Adjustment, Other Charges, and Round Off columns to the Purchase Orders Menu.
+- **Status**: ![](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square)
+
+---
+
+### 🔹 Task 2: Fix Balance Calculation in Purchase Orders Menu
+- **Page / Module**: Purchase Orders Menu
+- **Priority**: Moderate
+- **Issue / Requirement**: Validate and fix the calculation of balance amount in the Purchase Orders Menu.
+- **Solution / Resolution**: Pending validation and fix for balance amount calculation in Purchase Orders Menu.
+- **Status**: ![](https://img.shields.io/badge/Status-Pending-yellow?style=flat-square)
+
+---
+
+### 🔹 Task 3: Validate GRN & Advance Against PO Not Exceeding Purchase Value
+- **Page / Module**: Purchase Section / GRN & Advance Against PO
+- **Priority**: Moderate
+- **Issue / Requirement**: Validate and ensure that combined GRN Value and Advance against PO do not exceed the Purchase Value.
+- **Solution / Resolution**: Implemented validation checks preventing GRN Value and Advance against PO from exceeding the Purchase Value.
 - **Status**: ![](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square)
 
 ---
@@ -194,16 +624,19 @@
 
 ### 🔹 Task 2: Fix College/Institute Name Mismatch During Purchase Order Review
 - **Page**: Purchase Order Review / Purchase Section
-- **Issue**: When reviewing generated Purchase Orders, the institute/college name incorrectly mapped to a different indent record.
-- **Solution / Next Steps**: Inspect query joins in the review page code-behind and add explicit `InstituteCode` (`ic`) and `sc` matching to ensure correct college name mapping.
-- **Status**: ![](https://img.shields.io/badge/Status-Pending-yellow?style=flat-square)
+- **Priority**: Critical
+- **Issue**: When reviewing generated Purchase Orders and Advance against PO, the institute/college name incorrectly mapped to a different indent record.
+- **Solution / Resolution**: Updated query joins in the review code-behind with explicit `InstituteCode` matching to ensure accurate college/institute name display.
+- **Status**: ![](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square)
 
 ---
 
-### 🔹 Task 3: Feasibility Analysis for Multi-PO Vendor Consolidation on Emergency Indents
-- **Issue**: An emergency indent comprises items spanning three distinct categories intended to be fulfilled by a single vendor, currently necessitating fragmented PO generation.
-- **Solution / Next Steps**: Evaluate multi-select checkbox workflows with the engineering team to assess the feasibility of batching multiple PO line items into a unified vendor dispatch.
-- **Status**: ![](https://img.shields.io/badge/Status-Pending-yellow?style=flat-square)
+### 🔹 Task 3: Multi-Item PO Vendor Consolidation on Emergency Indents
+- **Page / Module**: Emergency Indents / PO Generation
+- **Priority**: Critical
+- **Issue**: An emergency indent comprises items spanning multiple categories intended to be fulfilled by a single vendor, necessitating consolidated PO generation.
+- **Solution / Resolution**: Provided multi-select checkboxes to select multiple items and consolidate them into a single PO in Emergency Indents.
+- **Status**: ![](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square)
 
 ---
 
