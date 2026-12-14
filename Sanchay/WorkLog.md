@@ -2,6 +2,50 @@
 
 ---
 
+## 📅 02-12-2026
+
+### 🔹 Task 1: Add Comparative Statement PDF in PO Entry Level
+- **Page / Module**: Purchase Order (PO) Entry
+- **Issue / Requirement**: During PO creation, users were unaware of which vendor was awarded and their quoted price.
+- **Solution / Resolution**: Provided a button that generates and displays the comparative matrix as a PDF using the RFQ code.
+- **Status**: ![](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square)
+
+---
+
+### 🔹 Task 2: Fix Vendor Category Filtering in RFQ Floating
+- **Page / Module**: RFQ Floating / Vendor Listing
+- **Issue**: Vendors that did not belong to certain item categories were still being listed during RFQ floating.
+- **Solution / Resolution**: Removed the `vendorMaster_logs` table join and retained only category details table joins, ensuring only category-matching vendors are displayed.
+- **Status**: ![](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square)
+
+---
+
+### 🔹 Task 3: Exclude Inactive Vendors Across PO, Request for Payment, and Refund
+- **Page / Module**: PO Entry, Request for Payment, Refund to Vendor
+- **Issue / Requirement**: Inactive vendors should not appear in PO, Request for Payment, or Refund to Vendor screens.
+- **Solution / Resolution**: Added status validation so that any vendor with `status = inactive` is filtered out and never listed on any page.
+- **Status**: ![](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square)
+
+---
+
+### 🔹 Task 4: Support Decimal Quantities in PO Entry
+- **Page / Module**: Purchase Order (PO) Entry
+- **Issue**: Some items require decimal quantities during PO entry, but the input field currently rejects decimal values.
+- **Solution / Resolution**: Update the quantity textbox validation and numeric handling to accept decimal quantities.
+- **Status**: ![](https://img.shields.io/badge/Status-Pending-yellow?style=flat-square)
+
+---
+
+### 🔹 Task 5: Include Website URL in Due Reminder WhatsApp Messages
+- **Page / Module**: Due Reminders / WhatsApp Notifications
+- **Issue / Requirement**: Vendors needed a direct website URL included in due reminder notifications.
+- **Solution / Resolution**: Created a new WhatsApp message template containing the website URL and linked it to the reminder button so vendors receive notifications with the URL.
+- **Status**: ![](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat-square)
+
+---
+
+<br/>
+
 ## 📅 30-11-2026
 
 ### 🔹 Task 1: Prevent Duplicate PO Entries During PO Review
